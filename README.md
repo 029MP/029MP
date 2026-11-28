@@ -32,9 +32,8 @@ I study Computer Networking & Software on the Web Development track. At yutadev 
 | Project | My engineering work |
 | --- | --- |
 | **TavalodTO** | Designed the PERN backend, built scheduled birthday reminder workers with Redis and BullMQ, and managed Docker deployment. |
-| **BanMC Network** | Configured Velocity routing, Paper and Purpur game servers and pre-login authentication with LimboAuth and LimboAPI. |
-| **E-Commerce Backend & Jalali Analytics API** | Built PHP and SQL endpoints for monthly Solar Hijri sales reports, integrated marketplace feeds and deployed the backend. |
-| **Yuta Store & Client Deployments** | Set up Linux, Coolify and Cloudflare deployments, verified domains and integrated payment gateways and eNamad for storefronts. |
+| **BanMC Network** | Configured Velocity routing and Paper/Purpur servers, set up pre-login authentication with LimboAuth and LimboAPI, and prepared the Persian registration and login guide. |
+| **[MahdiLambo Store](https://mahdilambo.ir/)** | Improved the PHP/SQL backend and added product creation and sales reporting to the admin panel. |
 
 ## GitHub statistics & languages
 
@@ -47,3 +46,7 @@ Language totals cover public non-fork repositories. GitHub maintains the contrib
 ## Contact
 
 [Email](mailto:the.immdoo@gmail.com) · [Telegram @iMmdooo](https://t.me/iMmdooo)
+
+## License
+
+The [MIT License](LICENSE) covers the original automation scripts and workflows. Profile text and brand artwork are reserved. Third-party materials retain their respective terms.
