@@ -32,7 +32,6 @@ I study Computer Networking & Software on the Web Development track. At yutadev 
 | Project | My engineering work |
 | --- | --- |
 | **TavalodTO** | Designed the PERN backend, built scheduled birthday reminder workers with Redis and BullMQ, and managed Docker deployment. |
-| **My Moon & Your Star** | Built a Persian 3D memory constellation using React Three Fiber, Cloudflare Pages, D1 and R2. |
 | **BanMC Network** | Configured Velocity routing, Paper and Purpur game servers and pre-login authentication with LimboAuth and LimboAPI. |
 | **E-Commerce Backend & Jalali Analytics API** | Built PHP and SQL endpoints for monthly Solar Hijri sales reports, integrated marketplace feeds and deployed the backend. |
 | **Yuta Store & Client Deployments** | Set up Linux, Coolify and Cloudflare deployments, verified domains and integrated payment gateways and eNamad for storefronts. |
@@ -44,3 +43,7 @@ I study Computer Networking & Software on the Web Development track. At yutadev 
 Language totals cover public non-fork repositories. GitHub maintains the contribution calendar and public activity on my profile.
 
 [Contribution activity](https://github.com/029MP?tab=overview) · [Public repositories](https://github.com/029MP?tab=repositories)
+
+## Contact
+
+[Email](mailto:the.immdoo@gmail.com) · [Telegram @iMmdooo](https://t.me/iMmdooo)
