@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">MmDoo — Backend Developer and Deployment Engineer</title>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#253541"/></pattern><g id="rack"><path d="m0 0 96-51 112 59-96 52Z" fill="#2c4959" stroke="#7194a3"/><path d="m0 0 112 60v22L0 22Z" fill="#20333f" stroke="#517382"/><path d="m112 60 96-52v22l-96 52Z" fill="#111e28" stroke="#517382"/><path d="m8 8 96 51m15 1 79-43" stroke="#5eead4" stroke-width="2"/><path d="m15 15 38 20m-38-16 38 20" stroke="#7798a2"/><path d="m129 58 8-4m7-4 8-4" stroke="#5eead4" stroke-width="3"/></g></defs>
+<rect width="1200" height="340" rx="12" fill="#090c10"/><rect x="690" width="510" height="340" fill="url(#dots)"/>
+<g font-family="monospace" font-size="16" fill="#5eead4"><text x="60" y="68">029MP / ENGINEERING PORTFOLIO</text></g>
+<text x="55" y="172" fill="#e6edf3" font-family="sans-serif" font-size="94" font-weight="700">MmDoo<tspan fill="#38bdf8">.</tspan></text>
+<text x="60" y="221" font-family="sans-serif" font-size="29" fill="#e6edf3">Backend Developer &amp; Deployment Engineer</text><text x="60" y="271" font-family="monospace" font-size="17" fill="#94a3b8">Mohammad Pourghezel  /  Tehran, Iran</text>
+<path d="M683 178h112l63-36m210 40 68 36h64" fill="none" stroke="#38bdf8"/><use href="#rack" x="836" y="177"/><use href="#rack" x="836" y="145"/><use href="#rack" x="836" y="113"/>
+</svg>
