@@ -31,9 +31,9 @@ I study Computer Networking & Software on the Web Development track. At yutadev 
 
 | Project | My engineering work |
 | --- | --- |
-| **TavalodTO** | Designed the PERN backend, built scheduled birthday reminder workers with Redis and BullMQ, and managed Docker deployment. |
-| **BanMC Network** | Configured Velocity routing and Paper/Purpur servers, set up pre-login authentication with LimboAuth and LimboAPI, and prepared the Persian registration and login guide. |
+| **BanMC Network** | Configured Velocity routing and Paper/Purpur servers, designed a custom registration and login system, and prepared the Persian onboarding guide. A custom plugin linking the game network to the website backend is in development. |
 | **[MahdiLambo Store](https://mahdilambo.ir/)** | Improved the PHP/SQL backend and added product creation and sales reporting to the admin panel. |
+| **TavalodTO** | Designed the PERN backend, built scheduled birthday reminder workers with Redis and BullMQ, and managed Docker deployment. |
 
 ## GitHub statistics & languages
 
